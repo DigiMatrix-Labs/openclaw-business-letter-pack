@@ -1,0 +1,20 @@
+﻿{
+  "name": "openclaw-business-letter-pack",
+  "version": "1.0.0",
+  "description": "Five AI-powered skills for writing professional business letters",
+  "author": "Skills Company",
+  "license": "MIT",
+  "skillsmp": {
+    "type": "skill-pack",
+    "tier": "premium",
+    "price": 12,
+    "skills": [
+      "skills/formal-business-letter",
+      "skills/complaint-letter",
+      "skills/cover-letter",
+      "skills/resignation-letter",
+      "skills/thank-you-follow-up-letter"
+    ]
+  }
+}
+
