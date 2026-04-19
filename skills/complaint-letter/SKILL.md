@@ -7,6 +7,10 @@ version: 1.0.0
 
 # Complaint Letter
 
+## Important â€” Accuracy
+
+A complaint letter that makes false statements of fact about named individuals or businesses can create defamation liability for the sender. When gathering details, confirm the user can personally verify every fact included. Avoid speculation about the other party's motives, accusations of illegal conduct, or name-calling unless the user is prepared to document them. Stick to what happened, what the user experienced, and what the user wants done about it.
+
 ## What This Skill Does
 Writes and formats a clear, professional complaint letter as a Word document (.docx) or PDF that is ready to send to a company, service provider, or organisation.
 
@@ -110,4 +114,3 @@ Ask: "Would you like to adjust anything â€” the tone, the outcome you are r
 
 ## Expected Output
 A Word document (.docx) or PDF containing a professionally formatted complaint letter. The letter follows standard business letter format: user's address (top right), date, company address (left), subject line (bold), salutation, body, and formal sign-off with the user's name, title, and contact details. Approximately 1â€“2 pages depending on length selected. The document is ready to print and post, or to attach to an email.
-
